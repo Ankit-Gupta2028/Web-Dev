@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #1a1a1a;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            background-color: rgb(188, 176, 163);
+            border-radius: 6px;
+            padding: 30px;
+            width: 300px;
+            height: 450px;
+        }
+        h2{
+            color: rgb(63, 126, 228);
+            text-align: center;
+            margin-bottom: 30px;
+        
+            
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+           
+        }
+        input{
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid black;
+            font: 1em sans-serif;
+        
+
+           
+        }
+        button{
+            background-color: rgb(77, 152, 218);
+            color: white;
+            border-radius: 5px;
+            padding:  10px;
+        }
+        button:hover{
+            background-color: rgb(59, 123, 207);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Login</h2>
+
+        <form >
+            <input type="text" placeholder="Enter your Name">
+            <input type="text" placeholder="Enrollment Number">
+            <input type="text" placeholder="DOB">
+            <input type="text" placeholder="Mobile Number">
+            <input type="text" placeholder="Address">
+            <input type="email" name="" placeholder="Enter you mail" id="">
+            <input type="password" name="" placeholder="Password" id="">
+            <button type="button">Login</button>
+        </form>
+
+    </div>
+    
+</body>
+</html>
