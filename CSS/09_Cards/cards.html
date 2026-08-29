@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards</title>
+</head>
+<style>
+    body{
+        font-family: Arial,  sans-serif;
+        margin: 0px;
+        padding: 20px;
+    }
+    .container{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 100vh;
+        
+    }
+    .cards{
+        border: 4px solid black;
+        height: 500px;
+        width: 400px;
+        border-radius: 15px;
+       
+        padding: 20px;
+        
+    }
+    .Image{
+        height: 350px;
+        margin-bottom: 15px;
+
+    }
+    .Image img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;      /* Fill the container without stretching */
+        display: block;         /* Removes small white gap below image */
+        border-radius: 10px;
+    }
+    .button{
+        border-radius: 50%;
+    }
+</style>
+<body>
+    <div class="container" >
+
+         <div class="cards">
+            <div class="Image">
+                 <img src="Computer-vision-556.jpg" alt="">
+            </div>
+            <p>Computer vision is a field of artificial intelligence that trains machines to interpret and understand visual information from images and videos.</p>
+        </div>
+
+        <div class="cards">
+            <div class="Image">
+                <img src="images copy.jpeg" alt="">
+                <h1>Rs 4999</h1>
+                <button>By Now</button>
+            </div>
+        </div>
+        <div class="cards">
+            <h1>3</h1>
+        </div>
+    </div>
+   
+</body>
+</html>
